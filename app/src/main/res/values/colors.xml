@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme Colors -->
+    <color name="primary_blue">#0052CC</color>
+    <color name="primary_blue_light">#E9F2FF</color>
+    <color name="background_light">#F5F7F9</color>
+
+    <!-- Priority & Status Colors -->
+    <color name="status_active">#36B37E</color>
+    <color name="status_on_hold">#FFB74D</color>
+    <color name="status_over_budget">#FF5252</color>
+    <color name="status_completed">#90A4AE</color>
+
+    <color name="priority_urgent">#F44336</color>
+    <color name="priority_high">#FB8C00</color>
+    <color name="priority_medium">#2196F3</color>
+    <color name="priority_low">#B0BEC5</color>
+
+    <!-- Text Colors -->
+    <color name="text_title">#1A1C1E</color>
+    <color name="text_body">#44474E</color>
+    <color name="text_hint">#74777F</color>
+
+    <!-- UI Elements -->
+    <color name="card_shadow">#15000000</color>
+    <color name="progress_track">#F0F2F5</color>
+</resources>

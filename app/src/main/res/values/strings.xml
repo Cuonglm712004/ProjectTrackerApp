@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">ProjectTrackerApp (for admin)</string>
+    <string name="title_projects">Projects</string>
+    <string name="title_search">Advanced Search</string>
+    <string name="title_cloud">Cloud Sync</string>
+    <string name="title_archived">Archived Projects</string>
+    <string name="title_edit">Edit Project</string>
+    <string name="title_review">Review Details</string>
+    <string name="title_details">Project Details</string>
+    <string name="title_add_expense">Add Expense</string>
+
+    <string name="btn_new_project">New Project</string>
+    <string name="btn_restore">Restore</string>
+    <string name="btn_delete_permanently">Delete Permanently</string>
+    <string name="btn_empty_trash">Empty Trash</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_confirm">Confirm &amp; Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+
+    <string name="msg_archived_deletion">Items in the archive will be permanently deleted after 30 days of inactivity.</string>
+    <string name="msg_storage_status">STORAGE STATUS</string>
+    <string name="msg_pending_deletion">Items Pending Deletion</string>
+    <string name="msg_no_results">0 RESULTS FOUND</string>
+    <string name="msg_reset_filters">RESET FILTERS</string>
+
+    <string name="lbl_active">Active</string>
+    <string name="lbl_on_hold">On Hold</string>
+    <string name="lbl_completed">Completed</string>
+    <string name="lbl_canceled">Canceled</string>
+    <string name="lbl_all">All</string>
+
+    <string name="back">Back</string>
+</resources>
